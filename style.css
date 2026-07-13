@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 800px;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+.score {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.player-name {
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.score-value {
+    font-size: 48px;
+    font-weight: bold;
+    color: #00ff88;
+    text-shadow: 0 0 10px #00ff88;
+}
+
+.vs {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffaa00;
+    text-shadow: 0 0 10px #ffaa00;
+    margin: 0 40px;
+}
+
+#gameCanvas {
+    background: #000;
+    border: 3px solid #00ff88;
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+    display: block;
+    cursor: none;
+}
+
+.instructions {
+    color: white;
+    text-align: center;
+    font-size: 14px;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 15px 30px;
+    border-radius: 8px;
+    max-width: 800px;
+}
+
+.instructions p {
+    margin: 5px 0;
+}
+
+/* 响应式设计 */
+@media (max-width: 900px) {
+    .scoreboard,
+    #gameCanvas,
+    .instructions {
+        width: 90vw;
+        max-width: 600px;
+    }
+    
+    #gameCanvas {
+        width: 100%;
+        height: auto;
+    }
+    
+    .score-value {
+        font-size: 36px;
+    }
+    
+    .vs {
+        margin: 0 20px;
+    }
+}
